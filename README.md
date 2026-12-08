@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="140" alt="Logo du projet"></p>
+
 # 🎓 ColibrIA Alternance — veille d'offres sur Discord
 
 Le petit frère de [ColibrIA](https://github.com/justinecombeaubts/veille-ia-bot), avec le même fonctionnement et le même style de messages. Toutes les 12 heures, GitHub Actions lit les offres d'alternance de HelloWork (sans clé) et, si tu as ajouté leurs clés, des API publiques France Travail et La bonne alternance, écarte les doublons, fait noter chaque **nouvelle** offre par un LLM selon `profil.md` (tiré de mon CV), puis poste les offres pertinentes (note ≥ 6) dans mon salon Discord dédié.
